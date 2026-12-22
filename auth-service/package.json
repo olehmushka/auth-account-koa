@@ -76,7 +76,7 @@
     "http-status": "^1.4.2",
     "jsonwebtoken": "^8.5.1",
     "knex": "^0.20.11",
-    "koa": "2.11.0",
+    "koa": "3.3.1",
     "koa-body": "^4.1.1",
     "koa-bodyparser": "^4.2.1",
     "koa-compose": "^4.1.0",
